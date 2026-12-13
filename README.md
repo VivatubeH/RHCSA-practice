@@ -19,3 +19,11 @@ EX200 (**100% 실기 기반, 인터넷 차단 환경, 객관식 없음**)
 ## 비용
 - 글로벌 표준 응시료 : $500
 - 국내 교육센터 통할 시 : 약 50만원
+
+### 준비 자료
+- RHCSA Choonham님 학습 가이드
+  - https://github.com/Choonham/RHCSA9_EX200_study_guide/blob/main/README_ko.md
+
+- Udemy 강의 
+  - Complete Linux Training Course to Get Your Dream IT Job 2026
+  - Linux Redhat Certified System Administrator (RHCSA - EX200)
