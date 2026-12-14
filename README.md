@@ -27,3 +27,8 @@ EX200 (**100% 실기 기반, 인터넷 차단 환경, 객관식 없음**)
 - Udemy 강의 
   - Complete Linux Training Course to Get Your Dream IT Job 2026
   - Linux Redhat Certified System Administrator (RHCSA - EX200)
+
+- Linux 이론 문제 페이지 : https://itqbank.com/shell/files/
+
+리눅스 문제 풀이 사이트(실습)
+- https://endlesslinuxpractice.com/challenges?utm_source=chatgpt.com
